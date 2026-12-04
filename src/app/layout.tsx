@@ -23,37 +23,45 @@ const kalam = Kalam({
   display: "swap",
 });
 
-const siteUrl = "https://www.casalibertad.org.ar";
+const siteUrl = "https://casaliber.com.ar";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Casa Liber — Sumá a tu empresa",
+  title: "Casa Liber | Acompañamiento al salir de la cárcel, La Plata",
   description:
-    "Casa Liber acompaña a mujeres y a sus hijas e hijos en la salida del encierro para sostener su proyecto de vida. Sumá tu empresa a través de nuestros niveles de apoyo a Casa Liber.",
+    "Asociación civil de La Plata que acompaña a mujeres y a sus hijos e hijas en la salida del encierro. Conocé Casa MAgMA, nuestro dispositivo convivencial, y cómo sumarte.",
   keywords: [
     "Casa Liber",
     "Casa Libertad",
-    "responsabilidad social empresarial",
-    "RSE",
-    "Casa Magma",
+    "Casa MAgMA",
     "reinserción",
+    "salida de la cárcel",
     "La Plata",
   ],
   authors: [{ name: "Asociación Civil Casa Libertad" }],
   openGraph: {
-    title: "Casa Liber — Sumá a tu empresa",
+    title: "Casa Liber — Todos los vínculos importan",
     description:
-      "Hay vínculos que, con acompañamiento, vuelven a afianzarse. Sumá tu empresa al sostén de mujeres y sus hijas e hijos.",
+      "Acompañamos a mujeres y a sus hijos en la salida del encierro.",
     url: siteUrl,
     siteName: "Casa Liber",
     locale: "es_AR",
     type: "website",
+    images: [
+      {
+        url: "/images/100amigos/og_100amigos.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Casa Liber — Todos los vínculos importan",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Casa Liber — Sumá a tu empresa",
+    title: "Casa Liber — Todos los vínculos importan",
     description:
-      "Hay vínculos que, con acompañamiento, vuelven a afianzarse. Sumá tu empresa al sostén de estas familias.",
+      "Acompañamos a mujeres y a sus hijos en la salida del encierro.",
+    images: ["/images/100amigos/og_100amigos.jpg"],
   },
 };
 

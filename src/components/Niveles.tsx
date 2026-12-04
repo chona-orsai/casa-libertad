@@ -31,7 +31,7 @@ const TIERS = [
     outline: true,
     items: [
       "Todo lo del nivel Sostén",
-      "Asociación destacada a un objetivo específico de Casa Magma",
+      "Asociación destacada a un objetivo específico de Casa MAgMA",
       "Participación en eventos institucionales",
       "Aporte a definir",
     ],

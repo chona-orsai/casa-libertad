@@ -3,7 +3,7 @@ import { eyebrow, sectionAlt, sectionHead, wrap } from "@/lib/styles";
 const REASONS = [
   {
     title: "Impacto medible",
-    text: "Tu aporte se destina a un programa concreto —por ejemplo, Casa Magma— con objetivos claros de reunificación familiar.",
+    text: "Tu aporte se destina a un programa concreto —por ejemplo, Casa MAgMA— con objetivos claros de reunificación familiar.",
   },
   {
     title: "Una causa que conecta",

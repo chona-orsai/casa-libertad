@@ -7,6 +7,7 @@ import {
 import { Logo } from "@/components/Logo";
 import { LoginForm } from "./login-form";
 import { logoutAdmin } from "./actions";
+import { CampaignCounter } from "./campaign-counter";
 import { SubscribersLedger, type Subscriber } from "./subscribers-ledger";
 
 export const dynamic = "force-dynamic";
@@ -148,6 +149,7 @@ export default async function AdminPage() {
       </header>
 
       <div className="relative z-10 mx-auto w-full max-w-5xl px-4 py-6 sm:px-8 sm:py-10">
+        <CampaignCounter />
         {error ? (
           <p
             className="border-l-[3px] border-tierra bg-tierra/10 px-4 py-3 text-sm text-tierra"

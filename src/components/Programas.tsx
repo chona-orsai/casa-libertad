@@ -4,7 +4,7 @@ const STAGES = [
   {
     flagship: true,
     tag: "Programa para madres jefas de hogar",
-    title: "Casa Magma",
+    title: "Casa MAgMA",
     text: "Dispositivo convivencial, alternativa a la cárcel, para mujeres con hijas e hijos pequeños. Es el espacio donde se sostiene la crianza acompañada, se promueve la autonomía progresiva, el ejercicio de la ciudadanía, y se fomenta la reunificación familiar.",
   },
   {

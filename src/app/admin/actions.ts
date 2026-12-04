@@ -8,6 +8,7 @@ import {
   setAdminSession,
   verifyAdminPassword,
 } from "@/lib/admin-auth";
+import { setCampaignAmigos } from "@/lib/campaign-stats";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { isTransferSubscriber } from "@/lib/transfer";
 
@@ -20,7 +21,7 @@ export async function loginAdmin(
   const password = String(formData.get("password") ?? "");
 
   if (!verifyAdminPassword(password)) {
-    return { error: "Contraseña incorrecta" };
+    return { error: "Contrase\u00f1a incorrecta" };
   }
 
   await setAdminSession();
@@ -32,7 +33,7 @@ export async function logoutAdmin() {
   redirect("/admin");
 }
 
-/** Aprueba un comprobante de transferencia y otorga 1 mes de suscripción. */
+/** Aprueba un comprobante de transferencia y otorga 1 mes de suscripcion. */
 export async function approveTransferSubscription(subscriberId: string) {
   if (!(await isAdminAuthenticated())) {
     throw new Error("No autorizado");
@@ -72,4 +73,20 @@ export async function approveTransferSubscription(subscriberId: string) {
   if (updateError) throw updateError;
 
   revalidatePath("/admin");
+}
+
+/** Actualiza el contador de la campana "100 amigos" y refresca las paginas publicas. */
+export async function updateCampaignAmigos(formData: FormData) {
+  if (!(await isAdminAuthenticated())) {
+    throw new Error("No autorizado");
+  }
+
+  const raw = String(formData.get("amigos") ?? "").trim();
+  const amigos = Number(raw);
+  if (!/^\d+$/.test(raw) || !Number.isSafeInteger(amigos) || amigos > 100000) {
+    throw new Error("N\u00famero inv\u00e1lido");
+  }
+
+  await setCampaignAmigos(amigos);
+  revalidatePath("/", "layout");
 }

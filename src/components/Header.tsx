@@ -5,10 +5,11 @@ import { Logo } from "./Logo";
 import { btn, wrap } from "@/lib/styles";
 
 const NAV_LINKS = [
-  { href: "#quienes", label: "Quiénes somos" },
-  { href: "#programas", label: "Cómo trabajamos" },
-  { href: "#niveles", label: "Sumá tu empresa" },
-  { href: "#contacto", label: "Contacto" },
+  { href: "/#quienes", label: "Quiénes somos" },
+  { href: "/#programas", label: "Cómo trabajamos" },
+  // Oculto temporalmente (A1)
+  // { href: "/#niveles", label: "Sumá tu empresa" },
+  { href: "/#contacto", label: "Contacto" },
 ];
 
 export function Header() {
@@ -27,7 +28,7 @@ export function Header() {
       <div
         className={`${wrap} flex items-center justify-between px-5 py-3 sm:px-7 sm:py-3.5`}
       >
-        <a href="#top" aria-label="Casa Liber — inicio" className="no-underline">
+        <a href="/" aria-label="Casa Liber — inicio" className="no-underline">
           <Logo />
         </a>
 
@@ -48,7 +49,7 @@ export function Header() {
             ))}
           </ul>
           <span className="max-[860px]:hidden">
-            <a className={btn} href="#niveles">
+            <a className={btn} href="/#club">
               Sumate a Casa Liber
             </a>
           </span>
@@ -101,7 +102,7 @@ export function Header() {
           <li>
             <a
               className={`${btn} mt-3.5 !block w-full text-center`}
-              href="#niveles"
+              href="/#club"
               onClick={() => setOpen(false)}
             >
               Sumate a Casa Liber
