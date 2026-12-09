@@ -2,11 +2,11 @@ import type { NextConfig } from "next";
 
 const CANONICAL_HOST = "https://casaliber.com.ar";
 
-// Dominios anteriores que deben redirigir (301) al dominio final.
+// Dominios anteriores → canónico. www.casaliber.com.ar lo maneja Vercel
+// (si también redirige acá hay loop con el redirect del panel).
 const LEGACY_HOSTS = [
   "casalibertad.org.ar",
   "www.casalibertad.org.ar",
-  "www.casaliber.com.ar",
 ];
 
 const nextConfig: NextConfig = {
